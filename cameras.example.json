@@ -1,0 +1,31 @@
+{
+  "cameras": [
+    {
+      "id": "cam_entrance",
+      "name": "Kirish eshigi",
+      "rtspUrl": "rtsp://admin:parol@192.168.1.101:554/Streaming/Channels/101",
+      "subStreamUrl": "rtsp://admin:parol@192.168.1.101:554/Streaming/Channels/102",
+      "rtspTransport": "tcp",
+      "motionEnabled": false,
+      "onvif": {
+        "enabled": true,
+        "host": "192.168.1.101",
+        "port": 80,
+        "username": "admin",
+        "password": "parol",
+        "profileToken": ""
+      }
+    },
+    {
+      "id": "cam_yard",
+      "name": "Hovli kamera",
+      "rtspUrl": "rtsp://admin:parol@192.168.1.102:554/cam/realmonitor?channel=1&subtype=0",
+      "subStreamUrl": "rtsp://admin:parol@192.168.1.102:554/cam/realmonitor?channel=1&subtype=1",
+      "rtspTransport": "tcp",
+      "motionEnabled": true,
+      "onvif": {
+        "enabled": false
+      }
+    }
+  ]
+}

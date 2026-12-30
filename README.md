@@ -86,6 +86,20 @@
 
 ---
 
+## 🔄 24/7 Fon rejimida ishlatish (`PM2` yoki `systemd`)
+
+Bot o‘chib qolmasdan 24 soat ishlashi uchun **PM2** dan foydalaning (Ubuntu VPS va Termux Ubuntu da ishlaydi):
+
+```bash
+npm install -g pm2
+pm2 start ecosystem.config.cjs
+pm2 save
+```
+
+*(Faqat VPS/Linux serverda server qayta yoqilganda ham o‘zi tushishi uchun: `pm2 startup`)*
+
+---
+
 ## 🧪 Testlar va tekshiruv
 
 ```bash

@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+cameras.json
+captures
+data
+*.traineddata
+.git
+tests
